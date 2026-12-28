@@ -146,6 +146,17 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
             </span>
 
             <div className="flex items-center gap-3">
+              {project.liveUrl && (
+                <a
+                  href={project.liveUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-500 text-xs font-mono text-white flex items-center gap-2 transition-colors interactive"
+                >
+                  <ExternalLink className="w-4 h-4" />
+                  <span>Live Demo</span>
+                </a>
+              )}
               {project.githubUrl && (
                 <a
                   href={project.githubUrl}

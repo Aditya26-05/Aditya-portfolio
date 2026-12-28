@@ -66,15 +66,84 @@ export const PORTFOLIO_DATA = {
 
   stats: [
     { label: "B.Tech IT Batch", value: "2024-28", suffix: "" },
-    { label: "Core Projects", value: "06", suffix: "+" },
-    { label: "Technologies", value: "15", suffix: "+" },
+    { label: "Core Projects", value: "09", suffix: "+" },
+    { label: "Technologies", value: "20", suffix: "+" },
     { label: "Commitment & Quality", value: "100", suffix: "%" },
   ],
 
   projects: [
     {
-      id: "online-marketplace",
+      id: "env-vault",
       number: "01",
+      title: "EnvVault — Encrypted Cloud Secrets Manager",
+      category: "Software",
+      categoryTags: ["FastAPI", "React TS", "Docker", "Terraform"],
+      date: "2026.12",
+      year: "2026",
+      technologies: ["Python", "FastAPI", "React", "TypeScript", "JWT", "Fernet AES", "Docker", "Terraform AWS", "GitHub Actions"],
+      description: "A secure full-stack vault that lets developers safely store, organize, mask, and export API keys and .env variables across dev, staging, and production.",
+      longDescription: "Built to solve accidental secret leaks, EnvVault encrypts every secret value at rest with Fernet AES before saving it to SQLite. Users register/login with salted PBKDF2 password hashing and JWT tokens, isolate secrets by project and environment, reveal values on demand, export .env files, and review an audit log of every access.",
+      problem: "Sharing API keys and .env files over chat or committing them to Git leads to accidental credential leaks and zero visibility into who accessed what.",
+      solution: "An encrypted, user-authenticated web console with masked secret views, strict per-user project isolation, audit logging, Docker Compose setup, CI tests, and Terraform AWS infrastructure.",
+      features: [
+        "PBKDF2 salted password hashing & JWT Bearer authentication",
+        "Fernet AES encryption at rest with masked default display",
+        "Development, staging & production environment separation",
+        "One-click .env file export & full access audit log",
+        "Pytest security suite, Docker Compose, GitHub Actions CI & Terraform AWS IaC"
+      ],
+      githubUrl: "https://github.com/Aditya26-05/env-vault",
+      status: "Completed"
+    },
+    {
+      id: "snippet-vault",
+      number: "02",
+      title: "SnippetVault — Code Snippet & Markdown Notes",
+      category: "Software",
+      categoryTags: ["FastAPI", "React TS", "SQLite", "Docker"],
+      date: "2026.12",
+      year: "2026",
+      technologies: ["Python", "FastAPI", "Pydantic v2", "SQLite", "React", "TypeScript", "Vite", "Docker", "GitHub Actions"],
+      description: "A live full-stack developer app to save, search, tag, copy, and preview reusable code snippets and Markdown notes in one clean workspace.",
+      longDescription: "SnippetVault pairs a tested FastAPI + SQLite REST API (with Pydantic v2 validation and parameterized SQL) with a dark-mode React + TypeScript interface. Developers can filter by language or tag, search title/content instantly, toggle safe Markdown preview vs. raw source, and copy snippets in one click. Deployed live on Vercel and Render.",
+      problem: "Useful code snippets, SQL queries, and technical notes end up scattered across chat messages, local files, and browser tabs.",
+      solution: "A fast, searchable full-stack vault deployed to the cloud with tag/language filters, safe JSX Markdown rendering, automated pytest checks, Docker packaging, and CI.",
+      features: [
+        "Full CRUD REST API with FastAPI, Pydantic v2 & parameterized SQLite",
+        "Instant search, language filter & clickable tag pills",
+        "Safe React Markdown preview toggle & one-click copy",
+        "Live deployment on Vercel (frontend) & Render Docker (backend)",
+        "10/10 pytest checks & GitHub Actions CI pipeline"
+      ],
+      githubUrl: "https://github.com/Aditya26-05/snippet-vault",
+      liveUrl: "https://snippet-vault-seven-wheat.vercel.app",
+      status: "Completed"
+    },
+    {
+      id: "url-shortener",
+      number: "03",
+      title: "URL Shortener — Full-Stack Link Service",
+      category: "Software",
+      categoryTags: ["FastAPI", "React TS", "SQLite", "Docker"],
+      date: "2026.12",
+      year: "2026",
+      technologies: ["Python", "FastAPI", "SQLite", "React", "TypeScript", "Pytest", "Docker", "GitHub Actions"],
+      description: "A clean full-stack link shortener that turns long URLs into fast, shareable short links with click tracking and automated tests.",
+      longDescription: "A production-structured web service built with FastAPI and React/TypeScript. Validates incoming URLs, stores mappings in SQLite, serves instant redirects, tracks link analytics, and ships with a Dockerfile, automated pytest suite, and CI workflow.",
+      problem: "Long, messy URLs are hard to share and offer no simple way to track how often they are opened.",
+      solution: "A lightweight, containerized URL shortening API and dashboard with reliable redirects, click counts, and clean automated testing.",
+      features: [
+        "URL validation & short code generation API",
+        "Fast HTTP redirect handling with click count tracking",
+        "React + TypeScript management UI",
+        "Automated pytest suite, Dockerfile & CI workflow"
+      ],
+      githubUrl: "https://github.com/Aditya26-05/url-shortener",
+      status: "Completed"
+    },
+    {
+      id: "online-marketplace",
+      number: "04",
       title: "Online Marketplace for Local Businesses",
       category: "Software",
       categoryTags: ["Python", "Flask", "SQLite", "E-commerce"],
@@ -96,7 +165,7 @@ export const PORTFOLIO_DATA = {
     },
     {
       id: "milk-dairy-management",
-      number: "02",
+      number: "05",
       title: "Milk Dairy Management System",
       category: "Android",
       categoryTags: ["Android", "Java", "SQLite", "Database"],
@@ -118,7 +187,7 @@ export const PORTFOLIO_DATA = {
     },
     {
       id: "ai-personal-assistant",
-      number: "03",
+      number: "06",
       title: "AI Personal Assistant / Chatbot",
       category: "AI-ML",
       categoryTags: ["Python", "NLP", "AI/ML", "Chatbot"],
@@ -140,7 +209,7 @@ export const PORTFOLIO_DATA = {
     },
     {
       id: "student-performance-prediction",
-      number: "04",
+      number: "07",
       title: "Student Performance Prediction",
       category: "Data Science",
       categoryTags: ["Python", "Pandas", "Scikit-learn", "Data Analysis"],
@@ -162,7 +231,7 @@ export const PORTFOLIO_DATA = {
     },
     {
       id: "house-price-prediction",
-      number: "05",
+      number: "08",
       title: "House Price Prediction",
       category: "AI-ML",
       categoryTags: ["Python", "Regression", "Scikit-learn", "ML"],
@@ -184,7 +253,7 @@ export const PORTFOLIO_DATA = {
     },
     {
       id: "data-analytics-dashboard",
-      number: "06",
+      number: "09",
       title: "Data Analytics Dashboard",
       category: "Analytics",
       categoryTags: ["Python", "SQL", "Power BI", "Analytics"],
@@ -218,9 +287,10 @@ export const PORTFOLIO_DATA = {
       ]
     },
     {
-      title: "Web Engineering",
-      description: "Building responsive, modern, and interactive user interfaces",
+      title: "Web & Cloud Engineering",
+      description: "Building secure full-stack apps, REST APIs, and cloud-ready deployments",
       skills: [
+        { name: "FastAPI", level: "Advanced" },
         { name: "React", level: "Advanced" },
         { name: "Next.js", level: "Intermediate" },
         { name: "Tailwind CSS", level: "Advanced" },
@@ -260,13 +330,15 @@ export const PORTFOLIO_DATA = {
       ]
     },
     {
-      title: "Developer Tools",
-      description: "Version control, IDEs, and build environments",
+      title: "DevOps & Developer Tools",
+      description: "Containers, CI/CD pipelines, Infrastructure as Code, and testing",
       skills: [
-        { name: "Git", level: "Advanced" },
-        { name: "GitHub", level: "Advanced" },
+        { name: "Docker", level: "Intermediate" },
+        { name: "GitHub Actions", level: "Intermediate" },
+        { name: "Terraform (AWS)", level: "Foundational" },
+        { name: "Pytest", level: "Intermediate" },
+        { name: "Git / GitHub", level: "Advanced" },
         { name: "VS Code", level: "Expert" },
-        { name: "Android Studio", level: "Intermediate" },
       ]
     }
   ] as SkillCategory[],
