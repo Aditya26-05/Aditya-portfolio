@@ -68,7 +68,7 @@ export const PORTFOLIO_DATA = {
 
   stats: [
     { label: "B.Tech IT Batch", value: "2024-28", suffix: "" },
-    { label: "Core Projects", value: "03", suffix: "" },
+    { label: "Core Projects", value: "05", suffix: "" },
     { label: "Technologies", value: "18", suffix: "+" },
     { label: "Commitment & Quality", value: "100", suffix: "%" },
   ],
@@ -144,6 +144,49 @@ export const PORTFOLIO_DATA = {
       ],
       githubUrl: "https://github.com/Aditya26-05/url-shortener",
       videoUrl: "/demos/url-shortener.mp4",
+      status: "Completed"
+    },
+    {
+      id: "retail-sales-eda",
+      number: "04",
+      title: "Exploratory Data Analysis of Retail Sales",
+      category: "Data Science",
+      categoryTags: ["Python", "Pandas", "EDA", "Jupyter"],
+      date: "2026",
+      year: "2026",
+      technologies: ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn", "Jupyter Notebook"],
+      description: "An exploratory data analysis notebook uncovering sales trends, seasonal patterns, and customer insights from retail transaction data.",
+      longDescription: "A structured Jupyter Notebook project that cleans retail sales data, checks distributions and outliers, analyzes revenue and category performance, and visualizes actionable patterns.",
+      problem: "Raw retail transaction logs make it difficult to spot top-performing categories, seasonal trends, and anomalies.",
+      solution: "An end-to-end Python EDA workflow combining data cleaning, summary statistics, and clear visual charts to surface key business drivers.",
+      features: [
+        "Data cleaning, missing-value handling & preprocessing",
+        "Category, revenue & trend visualizations",
+        "Correlation and outlier inspection",
+        "Reproducible Jupyter Notebook on GitHub"
+      ],
+      githubUrl: "https://github.com/Aditya26-05/Exploratory-Data-Analysis-of-Retail-Sales",
+      status: "Completed"
+    },
+    {
+      id: "data-science-projects",
+      number: "05",
+      title: "Data Science Projects Collection",
+      category: "Data Science",
+      categoryTags: ["Python", "Data Science", "Jupyter"],
+      date: "2026",
+      year: "2026",
+      technologies: ["Python", "Pandas", "NumPy", "Scikit-learn", "Jupyter Notebook"],
+      description: "A GitHub collection of Python data science scripts, notebooks, and practice projects covering analysis and modeling workflows.",
+      longDescription: "An ongoing repository consolidating practical data science exercises, exploratory notebooks, and reusable Python analysis code built during B.Tech IT coursework and self-study.",
+      problem: "Data science experiments and coursework scripts are easy to lose when scattered across local folders.",
+      solution: "A single organized public GitHub repository documenting Python data analysis and machine learning work cleanly.",
+      features: [
+        "Python data analysis & modeling notebooks",
+        "Reusable preprocessing and visualization examples",
+        "Version-controlled public learning archive on GitHub"
+      ],
+      githubUrl: "https://github.com/Aditya26-05/data-science-projects",
       status: "Completed"
     }
   ] as Project[],
