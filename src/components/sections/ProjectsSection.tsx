@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowUpRight, Calendar, Tag, Layers, Filter } from 'lucide-react';
+import { ArrowUpRight, Calendar, ExternalLink, Github } from 'lucide-react';
 import SpotlightCard from '../ui/SpotlightCard';
 import TextReveal from '../ui/TextReveal';
 import ProjectModal from '../ui/ProjectModal';
@@ -81,9 +81,33 @@ export default function ProjectsSection() {
                     <p className="text-sm text-gray-300 font-sans leading-relaxed">
                       {project.description}
                     </p>
+
+                    {/* Inline Demo Video or Live Preview */}
+                    {project.videoUrl ? (
+                      <div
+                        className="rounded-xl overflow-hidden border border-white/10 bg-black/50"
+                        onClick={(e) => e.stopPropagation()}
+                      >
+                        <video
+                          src={project.videoUrl}
+                          controls
+                          playsInline
+                          preload="metadata"
+                          className="w-full max-h-[300px] object-contain"
+                        />
+                      </div>
+                    ) : project.previewImage ? (
+                      <div className="rounded-xl overflow-hidden border border-white/10 bg-black/40">
+                        <img
+                          src={project.previewImage}
+                          alt={`${project.title} preview`}
+                          className="w-full max-h-[300px] object-cover object-top"
+                        />
+                      </div>
+                    ) : null}
                   </div>
 
-                  {/* Tech Tags */}
+                  {/* Tech Tags & Direct Action Links */}
                   <div className="pt-4 border-t border-white/5 flex flex-wrap items-center justify-between gap-3">
                     <div className="flex flex-wrap gap-2">
                       {project.technologies.map((tech) => (
@@ -96,9 +120,35 @@ export default function ProjectsSection() {
                       ))}
                     </div>
 
-                    <span className="text-xs font-mono text-violet-400 font-medium group-hover:underline flex items-center gap-1">
-                      Explore Details →
-                    </span>
+                    <div className="flex items-center gap-2 flex-wrap">
+                      {project.liveUrl && (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(e) => e.stopPropagation()}
+                          className="px-3 py-1.5 rounded-lg text-xs font-mono bg-violet-600 hover:bg-violet-500 text-white inline-flex items-center gap-1.5 transition-colors"
+                        >
+                          <ExternalLink className="w-3.5 h-3.5" />
+                          <span>Live Demo</span>
+                        </a>
+                      )}
+                      {project.githubUrl && (
+                        <a
+                          href={project.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          onClick={(e) => e.stopPropagation()}
+                          className="px-3 py-1.5 rounded-lg text-xs font-mono bg-white/5 hover:bg-white/10 border border-white/10 text-gray-200 inline-flex items-center gap-1.5 transition-colors"
+                        >
+                          <Github className="w-3.5 h-3.5" />
+                          <span>GitHub</span>
+                        </a>
+                      )}
+                      <span className="text-xs font-mono text-violet-400 font-medium group-hover:underline ml-1">
+                        Details →
+                      </span>
+                    </div>
                   </div>
                 </SpotlightCard>
               </motion.div>

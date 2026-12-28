@@ -114,18 +114,9 @@
   opacity: 1;
 }
 
-/* Hide system cursor on desktop / pointer devices */
-@media (pointer: fine) {
-  *, *::before, *::after, html, body, a, button, input, [role="button"] {
-    cursor: none !important;
-  }
-}
-
-/* Hide custom cursor on mobile / touch screen */
-@media (pointer: coarse) {
-  .custom-cursor-element {
-    display: none !important;
-  }
+/* Use standard native OS cursor on all devices */
+a, button, [role="button"] {
+  cursor: pointer;
 }
 
 @keyframes border-beam {
