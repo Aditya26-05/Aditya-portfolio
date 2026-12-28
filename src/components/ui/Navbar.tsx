@@ -6,10 +6,9 @@ import { Menu, X, Terminal, ArrowUpRight } from 'lucide-react';
 import MagneticButton from './MagneticButton';
 
 const navItems = [
-  { name: 'About', href: '#about' },
-  { name: 'Skills', href: '#skills' },
   { name: 'Projects', href: '#projects' },
-  { name: 'GitHub', href: '#github' },
+  { name: 'Skills', href: '#skills' },
+  { name: 'About', href: '#about' },
   { name: 'Education', href: '#education' },
   { name: 'Contact', href: '#contact' },
 ];

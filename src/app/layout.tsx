@@ -4,9 +4,6 @@ import './globals.css';
 import AuroraBackground from '@/components/ui/AuroraBackground';
 import Navbar from '@/components/ui/Navbar';
 import ScrollProgress from '@/components/ui/ScrollProgress';
-import ClickSpark from '@/components/ui/ClickSpark';
-import LoadingScreen from '@/components/ui/LoadingScreen';
-import CursorAnimation from '@/components/ui/CursorAnimation';
 
 const inter = Inter({
   subsets: ['latin'],
@@ -62,10 +59,7 @@ export default function RootLayout({
       className={`${inter.variable} ${syne.variable} ${spaceMono.variable} scroll-smooth dark`}
     >
       <body className="bg-[#07070a] text-gray-100 font-sans antialiased relative min-h-screen selection:bg-violet-600/30 selection:text-white">
-        <LoadingScreen />
         <ScrollProgress />
-        <CursorAnimation />
-        <ClickSpark />
         <AuroraBackground />
         <Navbar />
         <main className="relative z-10">{children}</main>

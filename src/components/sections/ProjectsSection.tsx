@@ -15,14 +15,14 @@ export default function ProjectsSection() {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
 
   return (
-    <section id="projects" className="py-24 px-4 sm:px-6 lg:px-8 relative z-10">
-      <div className="max-w-6xl mx-auto space-y-16">
+    <section id="projects" className="py-16 px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-6xl mx-auto space-y-12">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-8">
           <div className="space-y-4">
             <div className="flex items-center gap-2 text-violet-400 font-mono text-xs uppercase tracking-widest">
               <span className="w-8 h-px bg-violet-500/50" />
-              <span>03 // FEATURED WORK</span>
+              <span>01 // FEATURED PROJECTS</span>
             </div>
             <TextReveal
               text="ENGINEERED PROJECTS & SYSTEMS"
