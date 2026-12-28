@@ -14,6 +14,8 @@ export interface Project {
   features: string[];
   githubUrl?: string;
   liveUrl?: string;
+  videoUrl?: string;
+  previewImage?: string;
   status: 'Completed' | 'In Progress';
 }
 
@@ -93,6 +95,7 @@ export const PORTFOLIO_DATA = {
         "Pytest security suite, Docker Compose, GitHub Actions CI & Terraform AWS IaC"
       ],
       githubUrl: "https://github.com/Aditya26-05/env-vault",
+      previewImage: "/demos/env-vault.png",
       status: "Completed"
     },
     {
@@ -117,6 +120,7 @@ export const PORTFOLIO_DATA = {
       ],
       githubUrl: "https://github.com/Aditya26-05/snippet-vault",
       liveUrl: "https://snippet-vault-seven-wheat.vercel.app",
+      previewImage: "/demos/snippet-vault.png",
       status: "Completed"
     },
     {
@@ -139,6 +143,7 @@ export const PORTFOLIO_DATA = {
         "Automated pytest suite, Dockerfile & CI workflow"
       ],
       githubUrl: "https://github.com/Aditya26-05/url-shortener",
+      videoUrl: "/demos/url-shortener.mp4",
       status: "Completed"
     },
     {

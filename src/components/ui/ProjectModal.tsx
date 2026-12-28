@@ -82,6 +82,37 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
               </p>
             </div>
 
+            {/* Demo Video or Screenshot Preview */}
+            {project.videoUrl ? (
+              <div className="space-y-2">
+                <h3 className="text-xs font-mono text-violet-400 uppercase tracking-widest">
+                  Demo Video
+                </h3>
+                <div className="rounded-2xl overflow-hidden border border-white/10 bg-black/50">
+                  <video
+                    src={project.videoUrl}
+                    controls
+                    playsInline
+                    preload="metadata"
+                    className="w-full max-h-[420px] object-contain"
+                  />
+                </div>
+              </div>
+            ) : project.previewImage ? (
+              <div className="space-y-2">
+                <h3 className="text-xs font-mono text-violet-400 uppercase tracking-widest">
+                  Live Preview
+                </h3>
+                <div className="rounded-2xl overflow-hidden border border-white/10 bg-black/50">
+                  <img
+                    src={project.previewImage}
+                    alt={`${project.title} preview`}
+                    className="w-full max-h-[420px] object-contain"
+                  />
+                </div>
+              </div>
+            ) : null}
+
             {/* Technologies Badges */}
             <div>
               <h3 className="text-xs font-mono text-violet-400 uppercase tracking-widest mb-3 flex items-center gap-1.5">
