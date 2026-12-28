@@ -10,24 +10,9 @@ import DecryptedText from '../ui/DecryptedText';
 import BorderBeam from '../ui/BorderBeam';
 import { PORTFOLIO_DATA, Project } from '@/data/portfolio';
 
-const filterCategories = [
-  'All',
-  'Software',
-  'Android',
-  'AI-ML',
-  'Data Science',
-  'Analytics',
-];
-
 export default function ProjectsSection() {
   const { projects } = PORTFOLIO_DATA;
-  const [activeFilter, setActiveFilter] = useState('All');
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
-
-  const filteredProjects = projects.filter((project) => {
-    if (activeFilter === 'All') return true;
-    return project.category === activeFilter;
-  });
 
   return (
     <section id="projects" className="py-24 px-4 sm:px-6 lg:px-8 relative z-10">
@@ -44,32 +29,12 @@ export default function ProjectsSection() {
               className="text-3xl sm:text-5xl font-display font-bold text-white tracking-tight"
             />
           </div>
-
-          {/* Filter Pills */}
-          <div className="flex flex-wrap items-center gap-2 bg-white/[0.02] p-1.5 rounded-2xl border border-white/10">
-            {filterCategories.map((cat) => {
-              const isActive = activeFilter === cat;
-              return (
-                <button
-                  key={cat}
-                  onClick={() => setActiveFilter(cat)}
-                  className={`px-3.5 py-1.5 rounded-xl text-xs font-mono transition-all duration-200 interactive ${
-                    isActive
-                      ? 'bg-violet-600 text-white font-medium shadow-lg shadow-violet-600/30'
-                      : 'text-gray-400 hover:text-white hover:bg-white/5'
-                  }`}
-                >
-                  {cat}
-                </button>
-              );
-            })}
-          </div>
         </div>
 
         {/* Projects Asymmetric Grid */}
         <motion.div layout className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <AnimatePresence mode="popLayout">
-            {filteredProjects.map((project, index) => (
+            {projects.map((project, index) => (
               <motion.div
                 key={project.id}
                 layout

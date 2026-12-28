@@ -68,8 +68,8 @@ export const PORTFOLIO_DATA = {
 
   stats: [
     { label: "B.Tech IT Batch", value: "2024-28", suffix: "" },
-    { label: "Core Projects", value: "09", suffix: "+" },
-    { label: "Technologies", value: "20", suffix: "+" },
+    { label: "Core Projects", value: "03", suffix: "" },
+    { label: "Technologies", value: "18", suffix: "+" },
     { label: "Commitment & Quality", value: "100", suffix: "%" },
   ],
 
@@ -144,138 +144,6 @@ export const PORTFOLIO_DATA = {
       ],
       githubUrl: "https://github.com/Aditya26-05/url-shortener",
       videoUrl: "/demos/url-shortener.mp4",
-      status: "Completed"
-    },
-    {
-      id: "online-marketplace",
-      number: "04",
-      title: "Online Marketplace for Local Businesses",
-      category: "Software",
-      categoryTags: ["Python", "Flask", "SQLite", "E-commerce"],
-      date: "2025.02",
-      year: "2025",
-      technologies: ["Python", "Flask", "SQLite", "E-commerce", "Business Logic"],
-      description: "A Python-based marketplace concept designed for local vendors to list products, manage inventory, and serve nearby customers more efficiently.",
-      longDescription: "A web-based marketplace platform built to bridge the gap between local businesses and their potential customers. The application enables businesses to create digital storefronts, list products and services, and reach a broader customer base through an organized digital portal.",
-      problem: "Local vendors frequently lack accessible digital tools to reach local customers beyond immediate foot traffic, limiting their operational scope and revenue growth.",
-      solution: "A lightweight, modular Python & Flask e-commerce system that enables local store owners to quickly setup digital product catalogs, manage inventory, and manage order inquiries.",
-      features: [
-        "Digital vendor storefronts & catalog management",
-        "Product search & category filtering",
-        "Local customer order & inquiry workflow",
-        "Inventory tracking dashboard for shop owners"
-      ],
-      githubUrl: "https://github.com/Aditya26-05",
-      status: "Completed"
-    },
-    {
-      id: "milk-dairy-management",
-      number: "05",
-      title: "Milk Dairy Management System",
-      category: "Android",
-      categoryTags: ["Android", "Java", "SQLite", "Database"],
-      date: "2025.03",
-      year: "2025",
-      technologies: ["Android Studio", "Java", "SQLite", "Database", "Android UI"],
-      description: "An Android-based management application designed to simplify dairy operations, billing, and daily transaction records.",
-      longDescription: "A mobile application created to digitize traditional milk collection center records. Replaces manual paper registers with reliable local SQLite storage, automated billing calculation based on fat/quantity, and member account tracking.",
-      problem: "Traditional dairy centers rely heavily on error-prone paper logs, leading to discrepancies during monthly payouts and customer disputes.",
-      solution: "An intuitive Android native app that logs daily milk entries (FAT, SNF, Liters), calculates milk rates automatically, and generates summaries for farmers.",
-      features: [
-        "Farmer member profile management",
-        "Daily morning & evening milk collection entry",
-        "Automated rate calculation & billing ledger",
-        "Offline-first local data persistence using SQLite"
-      ],
-      githubUrl: "https://github.com/Aditya26-05",
-      status: "Completed"
-    },
-    {
-      id: "ai-personal-assistant",
-      number: "06",
-      title: "AI Personal Assistant / Chatbot",
-      category: "AI-ML",
-      categoryTags: ["Python", "NLP", "AI/ML", "Chatbot"],
-      date: "2025.04",
-      year: "2025",
-      technologies: ["Python", "NLP", "AI/ML", "Chatbot", "Text Processing"],
-      description: "An intelligent assistant concept built to understand user queries, respond naturally, and assist with everyday tasks using NLP and ML-driven logic.",
-      longDescription: "An intelligent conversational assistant combining natural language processing pipelines and intent recognition to deliver contextually aware answers and automate user routine workflows.",
-      problem: "Navigating separate utilities for simple tasks and information retrieval creates context switching overhead.",
-      solution: "A unified AI chatbot agent that parses user natural language inputs, classifies user intents, and triggers automated actions or rich answers.",
-      features: [
-        "Natural language intent parsing & entity extraction",
-        "Contextual conversation history tracking",
-        "Custom task automation module",
-        "Interactive CLI & web chat UI"
-      ],
-      githubUrl: "https://github.com/Aditya26-05",
-      status: "Completed"
-    },
-    {
-      id: "student-performance-prediction",
-      number: "07",
-      title: "Student Performance Prediction",
-      category: "Data Science",
-      categoryTags: ["Python", "Pandas", "Scikit-learn", "Data Analysis"],
-      date: "2025.05",
-      year: "2025",
-      technologies: ["Python", "Pandas", "NumPy", "Scikit-learn", "Data Analysis"],
-      description: "A machine learning project that predicts student outcomes using academic and behavioral data patterns.",
-      longDescription: "A predictive analytics project engineered to analyze historical academic logs, attendance records, and study habits to forecast student performance and flag academic risks early.",
-      problem: "Educational institutions often identify struggling students only after examination results, when interventions are too late.",
-      solution: "A supervised machine learning model pipeline that processes multi-dimensional student metrics and predicts final grades with high precision.",
-      features: [
-        "Comprehensive Exploratory Data Analysis (EDA)",
-        "Feature encoding and standardization pipeline",
-        "Regression & classification model evaluations",
-        "Feature importance visualization for educators"
-      ],
-      githubUrl: "https://github.com/Aditya26-05",
-      status: "Completed"
-    },
-    {
-      id: "house-price-prediction",
-      number: "08",
-      title: "House Price Prediction",
-      category: "AI-ML",
-      categoryTags: ["Python", "Regression", "Scikit-learn", "ML"],
-      date: "2026.06",
-      year: "2026",
-      technologies: ["Python", "Pandas", "NumPy", "Scikit-learn", "Regression"],
-      description: "A regression-based project for predicting property prices using housing features and historical market attributes.",
-      longDescription: "An advanced regression analysis model that evaluates house location, square footage, amenities, and market conditions to estimate fair market value.",
-      problem: "Property valuation in volatile real estate markets is subjective and inconsistent across non-standardized feature sets.",
-      solution: "A machine learning regression model (Random Forest / Gradient Boosting) trained on historical housing data to output accurate price estimates.",
-      features: [
-        "Outlier detection and missing value imputation",
-        "Correlation matrix analysis of real estate attributes",
-        "Multi-model regression benchmarking (Linear, Ridge, RF)",
-        "Price estimation interface with confidence bounds"
-      ],
-      githubUrl: "https://github.com/Aditya26-05",
-      status: "Completed"
-    },
-    {
-      id: "data-analytics-dashboard",
-      number: "09",
-      title: "Data Analytics Dashboard",
-      category: "Analytics",
-      categoryTags: ["Python", "SQL", "Power BI", "Analytics"],
-      date: "2026",
-      year: "2026",
-      technologies: ["Python", "SQL", "Power BI", "Dashboarding", "Analytics"],
-      description: "A data analytics project focused on transforming raw business data into insights through dashboards and SQL-based analysis.",
-      longDescription: "An end-to-end business intelligence analytics system that extracts raw operational data via SQL queries, performs data cleansing in Python, and presents interactive KPIs in Power BI.",
-      problem: "Organizations struggle to synthesize disparate transactional data into actionable executive insights.",
-      solution: "A dynamic Power BI & SQL dashboard suite capturing revenue trends, customer segments, and operational throughput.",
-      features: [
-        "Complex SQL queries for data aggregation & ETL",
-        "Interactive KPI cards, trend graphs & drill-downs",
-        "Customer segmentation analysis",
-        "Automated report metrics summary"
-      ],
-      githubUrl: "https://github.com/Aditya26-05",
       status: "Completed"
     }
   ] as Project[],
